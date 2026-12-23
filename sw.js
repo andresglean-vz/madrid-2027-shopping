@@ -1,4 +1,4 @@
-const CACHE = "mad27-shop-3825906afa";
+const CACHE = "mad27-shop-0d3ad38f1a";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "vendor/leaflet.js", "vendor/leaflet.css"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
